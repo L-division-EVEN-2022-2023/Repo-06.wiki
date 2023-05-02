@@ -1,0 +1,3 @@
+|Sr no | Apparatus |Mechanisms |Links |
+|--------|----------|------------|-----------|
+|1. Smart automatic Pet Feeder|Arduino UNO, 4*4 Matrix Keypad ,16**2 LCD Push, Button, Servo Motor, Resistor, Connecting Wires, Breadboard|It works on the mechanism of Servo motor which controls the opening and closing of food outlet|[https://circuitdigest.com/microcontroller-projects/automatic-pet-feeder-using-arduino](https://circuitdigest.com/microcontroller-projects/automatic-pet-feeder-using-arduino)
